@@ -7,7 +7,7 @@ provides a better, yet much easier, way to implement a shimmer effect on any des
 or **Manually** by specifying which views, colors, shimmer speed and many other configurations.
 
 <div style="text-align:center">
-<img src="./images/Waves-demo.gif" align="center" alt="demo" width="200"/>
+<img src="https://github.com/andromedcodes/Waves/blob/master/images/Waves-demo.gif" align="center" alt="demo" width="200"/>
 </div>
 
 # Setup
@@ -109,7 +109,7 @@ Waves.on(sampleTitle)
 **4.1 Stop all shimmers at once**
 
 <div style="text-align:center">
-<img src="./images/Waves-demo-2.gif" align="center" alt="demo-2" width="200"/>
+<img src="https://github.com/andromedcodes/Waves/blob/master/images/Waves-demo-2.gif" align="center" alt="demo-2" width="200"/>
 </div>
 
 [Waves](https://github.com/andromedcodes/Waves) provides a configuration to dismiss all shimmers from all views at once. In another words, once a view had received content,
